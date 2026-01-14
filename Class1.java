@@ -9,6 +9,6 @@ private void f2() {
  }
  @SuppressWarnings("unused")
 private void f3() {
- // Placeholder method (v3.0)
+ // Revised for hotfix (v3.0)
  }
 }
