@@ -11,4 +11,8 @@ private void f2() {
 private void f3() {
  // Revised for hotfix (v3.0)
  }
+ @SuppressWarnings("unused")
+private void f4() {
+ // Under development method (v4.0)
+ }
 }
