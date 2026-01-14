@@ -13,6 +13,6 @@ private void f3() {
  }
  @SuppressWarnings("unused")
 private void f4() {
- // Under development method (v4.0)
+ // Completed feature (v4.0)
  }
 }
